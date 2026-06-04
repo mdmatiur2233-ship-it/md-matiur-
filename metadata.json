@@ -1,0 +1,6 @@
+{
+  "name": "ATIKA GPT",
+  "description": "ATIKA GPT: The Future AI Assistant. High-end futuristic AI companion supporting voice commands, image understanding, and rich conversational tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
